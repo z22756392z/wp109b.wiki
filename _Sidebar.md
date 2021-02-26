@@ -1,4 +1,4 @@
-# [HomePage]()
+# [HomePage](https://github.com/z22756392z/wp109b/wiki)
 
 [第一周](week1.md)
 
