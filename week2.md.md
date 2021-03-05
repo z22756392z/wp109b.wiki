@@ -3,7 +3,7 @@
 ## HTML Attribute
 <p>attribute的使用要用小寫 且 要加""在數值兩側</p>
 <p>使用同樣attribute的項目 直接相加<p>
-<p>ex<p> 
+<p>ex</p> 
  ```html 
 <p style = "color:#ff0000; background-color : #00ff00;"> Hello </p>
 ```
