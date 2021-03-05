@@ -3,6 +3,18 @@
 ## image
 
 ```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>The src Attribute</h2>
+<p>HTML images are defined with the img tag, and the filename of the image source is specified in the src attribute:</p>
+
+<img src="img_girl.jpg" width =" 200" heigh ="200" alt = "a girl with jacket">
+
+</body>
+</html>
+
 
 ```
 
