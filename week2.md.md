@@ -2,6 +2,7 @@
 
 ## HTML Attribute
 <p>attribute的使用要用小寫 且 要加""在數值兩側</p>
+<p style = "color:#ff0000 background_color:#00ff00">使用同樣attribute的項目 直接相加<p>
 
 ### image
 
