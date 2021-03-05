@@ -41,6 +41,15 @@
 
 ```html
 <!DOCTYPE html>
+<h2 title = "This is the header"> I'm header </h2>
+<body>
+<p title = "This is the Paragraphs"> I'm Paragraphs </p>
+
+</body>
+</html>
+```
+
+## Html Paragraphs
 
 
 
