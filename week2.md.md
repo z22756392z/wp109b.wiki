@@ -1,6 +1,7 @@
 # 第二周筆記
 
 ## HTML Attribute
+<p>attribute的使用要用小寫 且 要加""在數值兩側</p>
 
 ### image
 
@@ -20,7 +21,7 @@
 
 ```
 
-## style
+### style
 
 ```html
 <html>
@@ -35,3 +36,33 @@
 </body>
 </html>
 ```
+
+### title
+
+```html
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
