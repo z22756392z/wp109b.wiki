@@ -5,7 +5,7 @@
 <p>使用同樣attribute的項目 直接相加<p>
 <p>ex<p> 
  ```html 
-<p>style = "color:#ff0000; background-color : #00ff00;" Hello </p>
+<p style = "color:#ff0000; background-color : #00ff00;"> Hello </p>
 ```
 
 ### image
