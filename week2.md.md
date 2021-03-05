@@ -51,6 +51,27 @@
 
 ## Html Paragraphs
 
+```html
+<!DOCTYPE html>
+<html>
+<h1>This is heading 1</h1>
+<p>This is some text.</p>
+<hr>
+
+<h2>This is heading 2</h2>
+<p>This is<br>a paragraph<br>with line breaks.</p>
+<hr>
+
+<h2>This is heading 2</h2>
+<pre>H   E    
+LL 
+O~   This is 
+   preformatted /pre>
+
+</html>
+```
+
+
 
 
 
