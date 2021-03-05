@@ -66,7 +66,8 @@
 <pre>H   E    
 LL 
 O~   This is 
-   preformatted /pre>
+   preformatted 
+</pre>
 
 </html>
 ```
