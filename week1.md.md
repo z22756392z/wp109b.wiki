@@ -1,6 +1,6 @@
 # 第一周筆記
 
-## html hypertext(超連結)
+## 超連結
 
 ```html
 <!DOCTYPE html>
