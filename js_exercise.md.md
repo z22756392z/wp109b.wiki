@@ -46,6 +46,7 @@ result:
 * hw 3:
 
 ``html
+
 function Prime(a ,b){  
     if(a > b){//swap
         var temp;
@@ -82,6 +83,7 @@ Prime(3, 15);
 ```
 
 result:
+
 ```html
 Prime number: 3
 Prime number: 5
