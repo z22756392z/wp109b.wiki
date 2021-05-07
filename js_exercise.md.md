@@ -45,7 +45,7 @@ result:
 
 * hw 3:
 
-``html
+```html
 
 function Prime(a ,b){  
     if(a > b){//swap
