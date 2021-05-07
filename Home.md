@@ -6,3 +6,6 @@
 *[第二周](week2.md)
 
 *[第五周](week5.md)
+
+------------------
+*[JavaScript 練習](js_exercise.md)
