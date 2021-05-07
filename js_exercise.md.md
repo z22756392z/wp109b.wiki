@@ -1,4 +1,4 @@
-*hw 1:
+* hw 1:
 
 ```html
 function star(n){
@@ -20,9 +20,10 @@ result:
 *
 *
 ```
-*hw 2:
+* hw 2:
 
 ```html
+
 function between_a_and_b( a, b){
     for(var i = a; i <= b ;i++){
         console.log("%d",i);
@@ -42,7 +43,7 @@ result:
 ```
 
 
-*hw 3:
+* hw 3:
 
 ``html
 function Prime(a ,b){  
