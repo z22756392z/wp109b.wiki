@@ -1,7 +1,7 @@
 hw 1:
 star
 
-
+```html
 function star(n){
     for(var i = 0 ; i < n ; i++){
         console.log("*");
@@ -11,3 +11,4 @@ function star(n){
 
 
 star(5);
+```
