@@ -4,7 +4,7 @@
 
 attribute的使用要用小寫 且 要加""在數值兩側
 
-使用同樣attribute的項目 直接相加 ex:
+使用同樣attribute的項目 直接用逗號連接 ex:
 ```html 
 <p style = "color:#ff0000; background-color : #00ff00;"> Hello </p>
 ```
