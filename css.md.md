@@ -9,9 +9,7 @@
 * 可用ccs檔案外部儲存
 
 ---
-## simple example
-
-* css 語法
+## CSS 語法
 ```html
 <!DOCTYPE html>
 <html>
