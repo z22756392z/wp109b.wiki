@@ -11,6 +11,7 @@
 ---
 ## simple example
 
+* css 語法
 ```html
 <!DOCTYPE html>
 <html>
