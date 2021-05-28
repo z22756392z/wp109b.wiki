@@ -8,6 +8,6 @@
 [第五周](week5.md)
 
 ---
-* [CSS](css.md)
+[CSS](css.md)
 
-* [JS](js.md)
+[JS](js.md)
