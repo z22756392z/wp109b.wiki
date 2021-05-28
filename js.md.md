@@ -1,6 +1,6 @@
 
 ## Def:
- To program the behavior of web pages
+### To program the behavior of web pages
 
 * JavaScript Can Change HTML Content
 * JavaScript Can Change HTML Attribute Values
