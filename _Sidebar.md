@@ -11,3 +11,6 @@
 [CSS](css.md)
 
 [JS](js.md)
+
+---
+[JS練習](js_exercise.md)
