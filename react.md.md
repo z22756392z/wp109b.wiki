@@ -18,7 +18,7 @@ return (
 
       <button className="square">
 
-       <em>this.props.vaule<em>     只是顯示this.prop.vaule
+       <em>this.props.vaule</em>     只是顯示this.prop.vaule
 
       </button>
       )
