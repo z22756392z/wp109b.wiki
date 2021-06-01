@@ -16,6 +16,6 @@
 
 ------------------
 ## 其他
-*[REACT](react.md)
+* [REACT](react.md)
 
 * [JavaScript 練習](js_exercise.md)
