@@ -6,6 +6,7 @@ It lets you compose complex UIs from small and isolated pieces of code called �
 
 <span>some <em>blue</em> text</span>
 
+```
 return (
 
       <button className="square">
@@ -14,12 +15,14 @@ return (
 
       </button>
       )
-
+```
+```
 return (
 
       <button className="square">
 
-       <span> <em>this.props.vaule</em> </span>     只是顯示this.prop.vaule
+      this.props.vaule      只是顯示this.prop.vaule
 
       </button>
       )
+``
