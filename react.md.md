@@ -2,11 +2,18 @@
 
 It is a declarative, efficient, and flexible **JavaScript library** for building user interfaces
 
-It lets you compose complex UIs from small and isolated pieces of code called “components”.
+It lets you compose complex UIs from small and isolated pieces of code called **\#1.components**.
 
-Allow us to easily create **\#1.Single Page Apps** -SPA's for short.
+Allow us to easily create **\#2.Single Page Apps** -SPA's for short.
 
-**\#1. how it work is:**
+**\1.components**
+
+a components contains 
+           template  : it is like a place we contain html but it is jss (not javascript).
+           and
+           logic.    : something like javascript.
+
+**\#2. how it work is:**
   
 the server only ever need to send a single html page to a browser for the website to run fully and then react takes over and manages the whole website in the browser including any kind of website data or user interactivity such as click events and even 
 routing from page to so users can still navigate from page to page by clicking links in the website
