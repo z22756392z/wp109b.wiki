@@ -8,12 +8,13 @@ Allow us to easily create **\#2.Single Page Apps** -SPA's for short.
 
 **\#1.components:**
 
-a components 
-           template: it is like a place we contain html but it is jss (not javascript).
+a components contain
+
+template: it is like a place we contain html but it is jss (not javascript).
            
-           and
+and
            
-           logic: something like javascript.
+logic: something like javascript.
 
 **\#2. how it work is:**
   
