@@ -4,7 +4,7 @@ It is a declarative, efficient, and flexible **JavaScript library** for building
 
 It lets you compose complex UIs from small and isolated pieces of code called “components”.
 
-Allow us to easily create #\ **Single Page Apps** -SPA's for short.
+Allow us to easily create # **Single Page Apps** -SPA's for short.
 
 
 
