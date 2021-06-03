@@ -8,26 +8,12 @@ Allow us to easily create **\#1.Single Page Apps** -SPA's for short.
 
 **\#1. how it work is:**
   
-the server only ever need to send a single html page to a browser for the website to run fully and then react takes over and 
+the server only ever need to send a single html page to a browser for the website to run fully and then react takes over and manages the whole website in the browser including any kind of website data or user interactivity such as click events and even 
+routing from page to so users can still navigate from page to page by clicking links in the website
 
-manages the whole website in the browser including any kind of website data or user interactivity such as click events and even 
+But those new pages are not sent to the browsers from the server instead react changes all the content in the browser depending on the route of the url of the link that the user clicks for example:  if a user clicks on the contact link then react will look at the url forward slash contact and then maybe inject a contact form onto the page so this process of react doing all of the work in the browser.
 
-routing from page to so users can still navigate from page to page by clicking links in the website but those new pages are not 
-
-sent to the browsers from the server instead react changes all the content in the browser depending on the route of the url of the 
-
-link that the user clicks for example:  if a user clicks on the contact link then react will look at the url forward slash contact 
-
-and then maybe inject a contact form onto the page so this process of react doing all of the work in the browser means that the 
-
-
-new page are loaded in really quickly and it results in very speedy users experience.   Now this process is in contrast to 
-
-traditional websites whereby every link a users clicks sends a request to the server for a new html page so if you click on a 
-
-contact link traditionally without react it would send a request to the server. The server would look at this url and then would 
-
-send it back an html page to the browser and it will be the same for every page.    
+Means that the new page are loaded in really quickly and it results in very speedy users experience.   Now this process is in contrast to traditional websites whereby every link a users clicks sends a request to the server for a new html page so if you click on a contact link traditionally without react it would send a request to the server. The server would look at this url and then would send it back an html page to the browser and it will be the same for every page.    
 
 
 ## Usage
