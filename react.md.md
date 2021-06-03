@@ -12,7 +12,7 @@ a components contain
 
 template: it is like a place we contain html but it is jss (not javascript).
            
-and
+&
            
 logic: something like javascript.
 
