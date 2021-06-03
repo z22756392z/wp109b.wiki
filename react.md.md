@@ -6,7 +6,8 @@ It lets you compose complex UIs from small and isolated pieces of code called â€
 
 Allow us to easily create **\#1.Single Page Apps** -SPA's for short.
 
-\# the 
+\#1. ### how it work is:
+  the server only ever need to send a single html page to a browser for the website to run fully and then  
 
 
 ## Usage
