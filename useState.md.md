@@ -1,3 +1,28 @@
+```
+import {useState} from 'react';
+
+const Home = () => {
+
+    let name = 'Brain';
+
+    const handleClick = () =>{
+        name = 'Iris'
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <p>{name}</p>
+            <button onClick = {handleClick }>Click me</button>
+        </div>
+      );
+}
+ 
+export default Home;
+```
+
+
+
 It doesn't update in the template. It is because the variable we create over `let name = 'Iris;'` is not reactive.
 
 By that I mean that react doesn't watch it for changes or react to changing so when the value does change.
