@@ -52,6 +52,8 @@ return (
       )
 ```
 
+{} specify dynamic vaule
+
 
 ## Click Events
 
