@@ -85,7 +85,7 @@ const   handleClick = () => {
       );
 ```
 
-and how pass in something ex: handleClick(text)  because parenthese invoke function automatically?
+and how pass in something ex: handleClick(text)  with the parenthese that  invoke function automatically?
 
 ---
 
