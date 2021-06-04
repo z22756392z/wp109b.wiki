@@ -1,7 +1,3 @@
-
-
-
-
 # What is React?
 
 It is a declarative, efficient, and flexible **JavaScript library** for building user interfaces
@@ -54,4 +50,37 @@ return (
 
       </button>
       )
+```
+
+
+## Question 
+
+why it would invoke right away the page start
+
+```
+const   handleClick = () => {
+        console.log("hello");
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <button onClick = {handleClick()}>Click me</button>
+        </div>
+      );
+```
+
+and why it would only invoke when click the button?
+
+```
+const   handleClick = () => {
+        console.log("hello");
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <button onClick = {handleClick}>Click me</button>
+        </div>
+      );
 ```
