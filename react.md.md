@@ -57,9 +57,14 @@ return (
 
 the event object or the event parameter that we automatically get access to inside these functions
 
-: onClick = function();
+: onClick = function;
 
 when the event occurs
+
+so  onClick = {handleClick } can directly get e (handleClick = (e))
+
+
+but ` <button onClick = {(e) => handleClickagain('Brian',e) }>Click me</button> ` how can it get the e parameter?
 
 ```
  const handleClick = (e) =>{
