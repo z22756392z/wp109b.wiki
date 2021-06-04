@@ -55,16 +55,43 @@ return (
 
 ## Click Events
 
+
+```
+ const handleClick = () =>{
+        console.log("hello" , e);
+    }
+
+    const   handleClickagain = (name) => {
+        console.log("hello again " + name , e.target);
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <button onClick = {handleClick }>Click me</button>
+            <button onClick = {() => handleClickagain('Brian') }>Click me</button>
+        </div>
+      );
+
+```
+
+
 the event object or the event parameter that we automatically get access to inside these functions
 
-: onClick = function;
+: ` onClick = function; `
 
 when the event occurs
 
-so  onClick = {handleClick } can directly get e (handleClick = (e))
+so ` onClick = {handleClick} ` can directly get ` e  `
 
 
-but ` <button onClick = {(e) => handleClickagain('Brian',e) }>Click me</button> ` how can it get the e parameter?
+but ` <button onClick = {() => handleClickagain('Brian') }>Click me</button> ` how can it get the e parameter?
+
+Because it not being referenced as the function (that one ` onClick = function; `)
+
+A:
+
+this one right here ` onClick = {() => handleClickagain('Brian') } ` the anonymous function gets access to the event object automatically if we want to use it inside our custom function (` handleClickagain('Brian'); `) we can just pass in as an argument and it can be third or be second it doesn't really matter
 
 ```
  const handleClick = (e) =>{
