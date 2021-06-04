@@ -1,3 +1,7 @@
+
+
+
+
 # What is React?
 
 It is a declarative, efficient, and flexible **JavaScript library** for building user interfaces
@@ -15,6 +19,8 @@ template: it is like a place we contain html but it is jss (not javascript).
 &
            
 logic: something like javascript.
+
+put it more simply components is just the function that return jss(template) with some js in it.
 
 **\#2. how it work is:**
   
