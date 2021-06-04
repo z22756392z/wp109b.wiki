@@ -53,7 +53,35 @@ return (
 ```
 
 
-## Question 
+## Click Events
+
+the event object or the event parameter that we automatically get access to inside these functions
+
+: onClick = function();
+
+when the event occurs
+
+```
+ const handleClick = (e) =>{
+        console.log("hello" , e);
+    }
+
+    const   handleClickagain = (name,e) => {
+        console.log("hello again " + name , e.target);
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <button onClick = {handleClick }>Click me</button>
+            <button onClick = {(e) => handleClickagain('Brian',e) }>Click me</button>
+        </div>
+      );
+
+```
+
+ 
+### Question 
 
 why it would invoke right away the page start
 
