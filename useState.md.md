@@ -12,12 +12,19 @@ So that when it changes, react detects that and it re-renders the template where
 
 And we use something called a hook and that hook is called *useState* 
 
+So hook and react is a special type of function that does a certain job.
+
+The useState hook gives us a way to make a reactive value and also provides us with a way to change that value whenever we want.
+
 ```
-import {useState} from 'react';
+import {useState} from 'react';  
+// need to first import 
+//the use of {} is because we want to destructure the usestate hook
+// and that is from react library.  so this grab the function from  the react library
 
 const Home = () => {
 
-    const [name, setName] = useState('Brian');
+    const [name, setName] = useState('Brian'); 
 
     const handleClick = () =>{
         setName('Iris');
