@@ -3,10 +3,10 @@ import {useState} from 'react';
 
 const Home = () => {
 
-    let name = 'Brain';
+    let name = 'Iris';
 
     const handleClick = () =>{
-        name = 'Iris'
+        name = 'Brian'
     }
 
     return (
