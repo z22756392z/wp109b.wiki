@@ -44,12 +44,18 @@ The useState hook gives us a way to make a reactive value and also provides us w
 ```
 import {useState} from 'react';  
 // need to first import 
-//the use of {} is because we want to destructure the usestate hook
+// the use of {} is because we want to destructure the usestate hook
 // and that is from react library.  so this grab the function from  the react library
 
 const Home = () => {
 
     const [name, setName] = useState('Brian'); 
+
+// And we use array destructuring to grab two value that this hook returns to us
+// The first value is this initial value so we can call it what we want
+// And the second value is a function which we can use to change that value
+// And most of time it gonna called set and then whatever we called the value(name)
+// so in this case setName
 
     const handleClick = () =>{
         setName('Iris');
