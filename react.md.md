@@ -86,3 +86,22 @@ const   handleClick = () => {
 ```
 
 and how pass in something ex: handleClick(text)  because parenthese invoke function automatically?
+
+---
+
+we can wrap it in anonymous function which isn't firing to begin with so only now when we click on this button it fires this function and then invokes the other which passes in the name 
+
+```
+    const   handleClick = (name) => {
+        console.log("hello " + name);
+    }
+
+    return (
+        <div className = "home">
+            <h2>Homepage</h2>
+            <button onClick = {() => {
+                handleClick('Brian');
+            }}>Click me</button>
+        </div>
+      );
+```
