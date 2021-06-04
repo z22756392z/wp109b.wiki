@@ -84,3 +84,5 @@ const   handleClick = () => {
         </div>
       );
 ```
+
+and how pass in something ex: handleClick(text)  because parenthese invoke function automatically?
