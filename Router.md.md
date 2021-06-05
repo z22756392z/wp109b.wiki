@@ -24,4 +24,18 @@ And the cycle would continue over and over and over as we click other page links
 
 ## How React work
 
-Now React applications don't work like this.
+Now React applications don't work like this.  They delegate all the routing and changing of page content to the browser only.
+
+And it start in th
+
+
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step1..png)
+
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step2..png)
+
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step3..png)
+
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step4..png)
+
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step5..png)
+
