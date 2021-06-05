@@ -16,7 +16,7 @@
 
 ------------------
 ## 其他
-* [REACT](react.md)
+* [React](react.md)
 
 * [Json](json.md)
 
