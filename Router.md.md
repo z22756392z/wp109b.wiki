@@ -48,3 +48,9 @@ And instead it gonna look to at the new page request and inject the required con
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/React_Websites_step5.png)
 
+## Sum
+
+So this is generally the react router work.   We assign a top level component for each route or page and that component is dynamically injected into the browser when we visit that route.    
+
+Now this whole process means that we are making less request to the server and whole website therefore feels and  faster and slicker 
+
