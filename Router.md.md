@@ -29,7 +29,7 @@ Now React applications don't work like this.  They delegate all the routing and 
 And it start in th
 
 
-![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step1..png)
+![image](https://github.com/z22756392z/wp109b/blob/main/react/image/React_Websites_step1.png)
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/Recat_Websites_step2..png)
 
