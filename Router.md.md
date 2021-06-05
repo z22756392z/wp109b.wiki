@@ -9,12 +9,13 @@ the server is generally gonna send back a full html page which we then view in t
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/No_Recat_Websites_step2..png)
 
-now if the user was to click on a link on the website to another page like the contact page it then sends a brand new request to the server  and then the 
-
-server responds by sending back a new contact html page
-
+now if the user was to click on a link on the website to another page like the contact page it then sends a brand new request to the server 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/No_Recat_Websites_step3..png)
 
-And the cycle would continue over and over and over as we click other page links in the website
+And then the server responds by sending back a new contact html page
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/No_Recat_Websites_step4..png)
+
+---
+
+And the cycle would continue over and over and over as we click other page links in the website
