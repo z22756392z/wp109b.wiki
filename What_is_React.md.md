@@ -6,6 +6,8 @@ It lets you compose complex UIs from small and isolated pieces of code called **
 
 Allow us to easily create **\#2.Single Page Apps** -SPA's for short.
 
+---
+
 **\#1.components:**
 
 a components contain
