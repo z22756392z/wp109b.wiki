@@ -16,6 +16,12 @@ And then the server responds by sending back a new contact html page
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/react/image/No_Recat_Websites_step4..png)
 
+## Sum
+
+And the cycle would continue over and over and over as we click other page links in the website so we are constantly making requests to the server for new pages. 
+
 ---
 
-And the cycle would continue over and over and over as we click other page links in the website
+## How React work
+
+Now React applications don't work like this.
