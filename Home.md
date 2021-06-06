@@ -16,7 +16,7 @@
 
 ------------------
 ## Project
-* [webgame](https://github.com/z22756392z/wp109b/tree/main/website)
+* [webgame](https://github.com/z22756392z/website)
 
 * [react-blog](https://github.com/z22756392z/webgame)
 
