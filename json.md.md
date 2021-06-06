@@ -1,1 +1,1 @@
-![image text](https://github.com/z22756392z/wp109b/blob/main/json/json_endpoint.png)
+![image](https://github.com/z22756392z/wp109b/blob/main/json/image/json_endpoint.png)
