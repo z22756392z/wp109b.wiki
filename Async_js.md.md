@@ -1,4 +1,4 @@
-Asynchronous JavaScript
+# Asynchronous JavaScript
 
 -Governs how we perform task which take some time to complete 
 
@@ -8,7 +8,7 @@ Asynchronous JavaScript
 
 ---
 
-Synchronous JavaScript
+# Synchronous JavaScript
 
 -JavaScript can run **one** statement at a time
 
