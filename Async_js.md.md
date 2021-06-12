@@ -14,6 +14,19 @@ We pass the asynchronous function or the statement some kind of callback functio
 
 And then that callback function is the thing that runs and finishes later on once the request is complete and the data comes back.
 
+
+### And what it mean is that:
+
+**the browser takes that request and it handle it outside of the scope of this single thread in another part of the browser**
+
+it also takes a callback function and puts it to one side too so that it knows to execute this later on,
+
+when the data comes back.
+
+So because this network requests has been taken out of this thread and is now running in different part of the browser javascript can carry on down the queue and run the remaining functions all the while the async is still going on.
+
+
+
 ---
 
 # Synchronous JavaScript
