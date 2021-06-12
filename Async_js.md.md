@@ -23,7 +23,7 @@ it also takes a callback function and puts it to one side too so that it knows t
 
 when the data comes back.
 
-So because this network requests has been taken out of this thread and is now running in different part of the browser javascript can carry on down the queue and run the remaining functions all the while the async is still going on.
+So because this network requests has been taken out of this thread and is now running in different part of the browser javascript can carry on down the queue and run the remaining functions all the while this is still going on the request for data.
 
 
 
