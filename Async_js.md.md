@@ -4,6 +4,6 @@
 
 * [HTTP Request](http_request.md)
 
-* [Json Data](Json-Data.md)
+* [Json Data](https://github.com/z22756392z/wp109b/wiki/Json-Data)
 
 * [Promise](promise.md)
