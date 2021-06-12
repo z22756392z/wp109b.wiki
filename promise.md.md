@@ -19,6 +19,16 @@ const request = new  XMLHttpRequest();
 };
     
 
+//
+//it look a bit messy so the followed are better
+//
+//requestHTTP('https://example.com').then(data =>{
+//    console.log(data);
+//},(err) =>{
+//    console.log(err);
+//});
+
+
 
 requestHTTP('https://example.com').then(data =>{
     console.log('promise resolved',data);
