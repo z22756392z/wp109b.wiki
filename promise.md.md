@@ -6,10 +6,10 @@ return new Promise((resolve, reject) => {
 const request = new  XMLHttpRequest();
 
     request.addEventListener('readystatechange', () =>{
-      if(request.readyState === 4 && request.status === 200){
+      if(request.readyState === 4 && request.status === 200){   // the resolve function will fire once the url request is success.
         const data = JSON.parse(request.responseText);
         resolve(data);
-      }else if(request.readyState === 4){
+      }else if(request.readyState === 4){                       //the reject function fire when the request failed.
         reject('erro getting resource');
       }
     });
