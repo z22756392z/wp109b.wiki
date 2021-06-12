@@ -25,6 +25,8 @@ when the data comes back.
 
 So because this network requests has been taken out of this thread and is now running in different part of the browser javascript can carry on down the queue and run the remaining functions all the while this is still going on the request for data.
 
+So it continue through these functions and then when it receives the data back from the network request and once the rest of the functions have been executed.  Then we're allowed to call this callback function and finish this original function  
+
 
 
 ---
