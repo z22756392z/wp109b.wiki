@@ -49,4 +49,10 @@ The object we get from response is something that the fetch API creates for us w
 ![image](https://miro.medium.com/max/1762/1*2M6A7Op4LuAsOqFfzFQ1ZQ.jpeg)
 
 
-However, inside the response object we can't see the data 
+However, inside the response object we can't see the data in here.
+
+Now if we open up the _proto_ where a lot of methods are found inside the object. We can see the method called json.
+
+![image](https://github.com/z22756392z/wp109b/blob/main/json/image/proto_json.png)
+
+So what we can do is use the method on the response object and that acutally gets us the data.
