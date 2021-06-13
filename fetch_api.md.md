@@ -34,8 +34,9 @@ But if there's a network error and we can't for whatever reason reach the resour
 
 ```
 fetch(resource).then((response) => {  // this return us a Promise. So it is either resolve or reject then, we can use the then method.
-  if()
+  if(status === 200 // or something)
   console.log('resolved', response);
+  else if(....)
 }).catch((err) =>{  // it is going to fire a callback function when there is an error.
   console.log('rejected', err);
 });  
@@ -51,8 +52,32 @@ The object we get from response is something that the fetch API creates for us w
 
 However, inside the response object we can't see the data in here.
 
-Now if we open up the _proto_ where a lot of methods are found inside the object. We can see the method called json.
+Now if we open up the _proto_ where a lot of methods are found inside. We can see the method called json.
 
 ![image](https://github.com/z22756392z/wp109b/blob/main/json/image/proto_json.png)
 
 So what we can do is use the method on the response object and that acutally gets us the data.
+
+```
+fetch(resource).then((response) => {  // this return us a Promise. So it is either resolve or reject then, we can use the then method.
+    console.log('resolved', response);
+  //response.json(); 
+  // this method right here get us a data and it passes it much like before we use json.pass this right here give use the response data
+  // And it passes it so that we can use it inside our code easily.
+  //
+  //const data = response.json();
+  //this won't work and the reason is because response.json right here is return **a Promise**
+  //Promise is something that typically takes a little bit of time to do and it can either be rejected or resolved.
+  //So if this is returning a Promise what we could do is instead
+
+    return reponse.json();//say return right here so the overall value the return value of this thing is this promise right here.
+  }).then(data => {// then we can tack on another then method inside here and this is promise chain
+        // we can actually take the data that we get back from the json method which when resolved gives us the data that we need 
+        console.log(data);
+  })
+  }).catch((err) =>{  // it is going to fire a callback function when there is an error.
+        console.log('rejected', err);
+});  
+
+
+```
