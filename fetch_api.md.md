@@ -74,7 +74,6 @@ fetch(resource).then((response) => {  // this return us a Promise. So it is eith
   }).then(data => {// then we can tack on another then method inside here and this is promise chain
         // we can actually take the data that we get back from the json method which when resolved gives us the data that we need 
         console.log(data);
-  })
   }).catch((err) =>{  // it is going to fire a callback function when there is an error.
         console.log('rejected', err);
 });  
