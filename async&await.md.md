@@ -10,6 +10,23 @@ fetch(resource).then((response) => {
         console.log('rejected', err);
 });  
 
+```
+
+It section off all of our asynchronous code into a single function an asynchronous function and then use the await keyword inside to chain promises together in a much more readable and logical way.
 
 
 ```
+const request = async () => {//known as an asynchronous function and whenever we called an asynchronous function that always return a Promise
+  const response  = await fetch('https://....');
+  //what is does is do this fetch and this return a Promise and this await keyword stops javascript right here
+  //it stops it from assigning a value to this variable, response, until the promise has resolved 
+  //once the promise has resolved we can take the value from that resolve function the response and assign it to this variable.
+
+  //And this won't blocking code because adding all of this inside an asynchronous function and this asynchronous function in itself is non-blocking
+  //So when we call function out here somewhere that isn't going to block the rest of the code this is returning a promise. So all of this stuff in being
+  //handled somewhere else in the browser so the rest of our code down here could carry on if it wanted to so we're only stopping it inside this 
+  //asynchronous function
+};
+```
+
+``
