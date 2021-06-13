@@ -18,6 +18,14 @@ It section off all of our asynchronous code into a single function an asynchrono
 ```
 const request = async () => {//known as an asynchronous function and whenever we called an asynchronous function that always return a Promise
   const response  = await fetch('https://....');
+  if(response. status !== 200){//when we use the fetch method if there's a problem with resource we're passing misspell or something and that resource
+                               //doesn't exist. Then this doesn't reject still resolved. So because the response is not valid it not 
+                               //been found then it is throwing some kind of error with response.json and it is rejecting this promise. 
+                               //So to combat this, we have to manually check if the response object have a status of 200
+
+  throw new Error('cannot fetch the data'); //when we throw an error inside an async function the Promise return by request async function is rejected 
+                                            //and therefore if it's rejected  we gonna catch it by catch method. 
+  }
   const data  = response.json();
 
   //what is does is do this fetch and this return a Promise and this await keyword stops javascript right here
