@@ -47,3 +47,6 @@ fetch(resource).then((response) => {  // this return us a Promise. So it is eith
 The object we get from response is something that the fetch API creates for us when we go out and get data and it's return to us, this response object.
 
 ![image](https://miro.medium.com/max/1762/1*2M6A7Op4LuAsOqFfzFQ1ZQ.jpeg)
+
+
+However, inside the response object we can't see the data 
