@@ -1,0 +1,49 @@
+The method ,XML HTTP request object, we've been using is an old way to make these request.
+
+And there's is a new way and quicker way to make this request using the native fetch API which is now built into the language.
+
+And it's going to require us to write much less code than the older way using the XML HTTP request object.
+
+Also it's going to implement the promise API under the hood which gonna make handling success in error case easy too.
+
+
+
+```
+fetch(resource).then((response) => {  // this return us a Promise. So it is either resolve or reject then, we can use the then method.
+  console.log('resolved', response);
+}).catch((err) =>{  // it is going to fire a callback function when there is an error.
+  console.log('rejected', err);
+});  
+
+
+```
+
+The way the fetch API work is that the promise is only ever rejected when we get some kind of network error for example if we're offline or we can't reach the API for some reason.
+
+So that's when we get a rejection.    If we just mistype url or the endpoint or the resource then we don't get a rejection it's not rejected.
+
+Instead, it's sill resolved and we get the response.
+
+However, in the response if we expand that we can see have a status of 404 is basically mean the resource can't be found.
+
+So we can still do a check for the status to make sure it's 200 before we do something with the data and then log out the error if we get 404 or something.
+
+But if there's a network error and we can't for whatever reason reach the resource then it's going to reject and we're going to fire the callback function
+
+
+
+```
+fetch(resource).then((response) => {  // this return us a Promise. So it is either resolve or reject then, we can use the then method.
+  if()
+  console.log('resolved', response);
+}).catch((err) =>{  // it is going to fire a callback function when there is an error.
+  console.log('rejected', err);
+});  
+
+```
+
+
+
+The object we get from response is something that the fetch API creates for us when we go out and get data and it's return to us, this response object.
+
+![image](https://miro.medium.com/max/1762/1*2M6A7Op4LuAsOqFfzFQ1ZQ.jpeg)
