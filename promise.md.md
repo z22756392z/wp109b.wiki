@@ -38,3 +38,30 @@ requestHTTP('https://example.com').then(data =>{
 
 
 ```
+
+
+Chaining Promise
+
+```
+.
+.
+.
+.
+
+
+
+requestHTTP('https://example.1.com').then(data =>{
+     console.log("Promise 1 resolve",data)
+     return requestHTTP("https://example.2.com")
+}).then(data => {
+     console.log("Promise 2 resolve",data);
+     return requestHTTP("https://example.2.com");
+}).then....
+.
+.
+.
+}).catch(err => {
+    console("failed to fetch",err);
+})
+
+```
