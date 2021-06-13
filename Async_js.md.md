@@ -9,3 +9,5 @@
 * [Json Data](https://github.com/z22756392z/wp109b/wiki/Json-Data)
 
 * [Promise](promise.md)
+
+* [Fetch API](fetch_api.md)
