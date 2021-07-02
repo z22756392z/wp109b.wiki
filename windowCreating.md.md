@@ -30,4 +30,4 @@ Unlike SDL which is full kind of thing like a Renderer there we can draw squares
 
 That'll be implemented either in DirectX or OpenGL and that's all kind of framework.
 
-All glfw is create a window and is multi-platform.
+All glfw is that it create a window and it is multi-platform.
