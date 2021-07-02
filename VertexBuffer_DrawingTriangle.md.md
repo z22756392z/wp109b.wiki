@@ -1,4 +1,4 @@
-# Modern OpenGL vs 
+## Modern OpenGL vs 
 
 The Modern OpenGL is very powerful.  And there're lots of things we could do.
 
