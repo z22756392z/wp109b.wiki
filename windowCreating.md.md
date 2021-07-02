@@ -2,13 +2,15 @@
 
 So in other word, the way that we create a window on Windows is we use the Win32 api.  We actually use the Windows API.
 
-Because the way that we create a window is going to be specific to operating system. Because that's like an operating system level thing. 
+### Because 
+
+the way that we create a window is going to be specific to operating system. Because that's like an operating system level thing. 
 
 And that's what others normally do if they was writing a game engine or something. 
 
 They would take the time to actually set up a window using the actual operating systems API for each platform that they want to support.
 
-## Because
+## Why use OpenGL
 
 this is specifically about OpenGL and how OpenGL work and how to write OpenGl code.
 
