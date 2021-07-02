@@ -12,6 +12,17 @@ Because that is just five line in the code and we're done.   It is easy to do an
 
 * vertex buffer
 
+it is just a buffer. It is an array of bytes or memory.
+
+The difference is it is in our GPU in our VR(video RAM).
+
 * shader
+
+A code run on GPU.
+
+Tell GPU how to draw.
+
+
+
 
 
