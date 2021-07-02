@@ -10,7 +10,7 @@ And that's what others normally do if they was writing a game engine or somethin
 
 They would take the time to actually set up a window using the actual operating systems API for each platform that they want to support.
 
-## Why use OpenGL
+## Why use glfw
 
 this is specifically about OpenGL and how OpenGL work and how to write OpenGl code.
 
