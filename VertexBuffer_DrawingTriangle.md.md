@@ -10,17 +10,9 @@ Because that is just five line in the code and we're done.   It is easy to do an
 
 ## However, to draw a triangle using modern OpenGL a few thing need to happen.
 
-* vertex buffer
+* vertex buffer it is just a buffer. It is an array of bytes or memory. The difference is it is in our GPU in our VR(video RAM).
 
-it is just a buffer. It is an array of bytes or memory.
-
-The difference is it is in our GPU in our VR(video RAM).
-
-* shader
-
-A code run on GPU.
-
-Tell GPU how to draw.
+* shader A code run on GPU. Tell GPU how to draw.
 
 
 
