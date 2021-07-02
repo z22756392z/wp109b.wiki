@@ -16,13 +16,13 @@ this is specifically about OpenGL and how OpenGL work and how to write OpenGl co
 
 So we don't really care about how to set up  a window and all That.
 
-## GLFW( Graphics Library Framework)
-
 So we use a library that will basically do that for us and all this library going to do is provide us with appropriate platform layer
 
 So in other word, it is going to provide us with a implementation of that windowing creation code and management code as well for Windows Mac and Linux.
 
 There are several library that allow us to do this. And one we're going to use called glfw.
+
+## GLFW( Graphics Library Framework)
 
 This is a lightweight library all it's going to do for us is create a window create an OpenGl context and give us access to some basic thing like input.
 
