@@ -1,4 +1,4 @@
-*[What is OpenGL](Opengl.md)
+* [What is OpenGL](Opengl.md)
 
 * [Creating Window](windowCreating.md)
 
