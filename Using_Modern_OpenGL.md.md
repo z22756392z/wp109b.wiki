@@ -24,7 +24,6 @@ what this library actually do is really straightforward.
 
 Basically all it does is it provides the OpenGL API specification kind of function declarations and symbol declarations and  constants and that stuff for us in the header file and then the kind of behind-the-scenes file, the Cpp file, the actual implementation of the library identifies what graphics drivers we're using finds the appropriate DLL files and then loads all the function pointers.  They just access the function that are already on our computer in binary form.
 
-And there are few libraries that can do this for us.
+And there are few libraries that can do this for us.(glue,glad...)
 
-And the one going to use is glue
 
