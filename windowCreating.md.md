@@ -8,7 +8,7 @@ And that's what others normally do if they was writing a game engine or somethin
 
 They would take the time to actually set up a window using the actual operating systems API for each platform that they want to support.
 
-## But
+## Because
 
 this is specifically about OpenGL and how OpenGL work and how to write OpenGl code.
 
@@ -16,7 +16,7 @@ So we don't really care about how to set up  a window and all That.
 
 ## GLFW( Graphics Library Framework)
 
-Because of that we use a library that will basically do that for us and all this library going to do is provide us with appropriate platform layer
+So we use a library that will basically do that for us and all this library going to do is provide us with appropriate platform layer
 
 So in other word, it is going to provide us with a implementation of that windowing creation code and management code as well for Windows Mac and Linux.
 
