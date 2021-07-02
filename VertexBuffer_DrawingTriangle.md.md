@@ -1,5 +1,5 @@
-## Modern OpenGL vs 
-
+## Modern OpenGL vs Legacy OpenGL
+ 
 The Modern OpenGL is very powerful.  And there're lots of things we could do.
 
 As a result, there's quite a lot setup we actually need to do, before we can see a triangle on the screen.
