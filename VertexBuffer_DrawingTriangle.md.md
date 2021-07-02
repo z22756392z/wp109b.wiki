@@ -10,5 +10,8 @@ Because that is just five line in the code and we're done.   It is easy to do an
 
 ## However, to draw a triangle using modern OpenGL a few thing need to happen.
 
+* vertex buffer
+
+* shader
 
 
