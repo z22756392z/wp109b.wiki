@@ -4,4 +4,4 @@
 
 * [modern opengl](modern_opengl.md)
 
-* [OpenGL doc](http://docs.gl/)
+* [OpenGL docs](http://docs.gl/)
