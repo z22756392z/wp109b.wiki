@@ -12,9 +12,9 @@ They would take the time to actually set up a window using the actual operating 
 
 this is specifically about OpenGL and how OpenGL work and how to write OpenGl code.
 
- so we don't really care about how to set up  a window and all That.
+So we don't really care about how to set up  a window and all That.
 
-##GLFW( Graphics Library Framework)
+## GLFW( Graphics Library Framework)
 
 Because of that we use a library that will basically do that for us and all this library going to do is provide us with appropriate platform layer
 
