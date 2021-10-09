@@ -28,4 +28,6 @@
 
 * [JavaScript 練習](js_exercise.md)
 
+* [deno 練習](deno.md)
+
 * [Opengl](Opengl.md)
