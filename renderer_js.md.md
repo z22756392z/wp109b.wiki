@@ -1,3 +1,4 @@
+```
 export function layout(title,content){
     return `<html>
     <head>
@@ -110,3 +111,4 @@ export function newPost(nowDate) {
       <p><input type="submit" value="Create"></p>
     </form>`)
 }
+```
